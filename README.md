@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/logo.jpeg" alt="Voice Tutor" width="120">
-
 # 🎙 Voice Tutor
 
 ### Speak a foreign language out loud, and keep your voice to yourself
