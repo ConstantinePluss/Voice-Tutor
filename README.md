@@ -11,7 +11,7 @@
 ![Privacy](https://img.shields.io/badge/voice-never%20leaves%20your%20PC-brightgreen?style=for-the-badge)
 ![GPU](https://img.shields.io/badge/GPU-not%20required-informational?style=for-the-badge)
 
-<img src="docs/screenshot.png" alt="Voice Tutor interface" width="820">
+<img src="screenshot.png" alt="Voice Tutor interface" width="820">
 
 </div>
 
